@@ -9,3 +9,8 @@
    * [[GHE Backups]]
 
 [[Assorted Opinions and Maxims for Jira Engineering]]
+   * [[Jira User and Directory Management]]  
+   * [[Jira Plugins]]  
+   * [[Jira Email]]  
+   * [[Jira and Selenium]]  
+   * [[Misc Jira Scripting]]  
