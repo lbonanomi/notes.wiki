@@ -8,15 +8,10 @@ Hopefully a few helpful notes for support engineers who have been assigned issue
 * [[Integrations and External Programs]]  
 * [Ergonomics & Annoyances](Ergonomics-and-Annoyances)    
 * [[GHE Throttles]]
+* [[Upgrades]]
     
   
   
 ### RESQUE
 
   * The maintenance queue pauses during backup executions
-  
-  
-
-### State of upgrade
-
-* Track upgrade status at /data/user/common/ghe-config.log
