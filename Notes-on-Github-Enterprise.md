@@ -6,20 +6,8 @@ Hopefully a few helpful notes for support engineers who have been assigned issue
 
 * [[GHE-Emergency-Procedures]]
 * [[Integrations and External Programs]]  
-* [Ergonomics & Annoyances](Ergonomics-and-Annoyances)  
-
-
-### Integrations and External Programs
-
-  
-  
-### Abuse Throttle
-
-* "The Abuse Throttle" can make stability problems ***much worse*** in a large corporate network. Unauthenticated API calls will have their ```rate_limit_key``` set to the caller's IP, and any user routed through that IP address will be treated as an abusive user. 
- 
- 
-Admins on networks that segregate traffic between PC and development networks with acess routers or firewalls please take note. 
-  
+* [Ergonomics & Annoyances](Ergonomics-and-Annoyances)    
+    
   
   
 ### RESQUE
