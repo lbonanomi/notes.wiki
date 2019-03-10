@@ -1,7 +1,12 @@
-# Idioms for managing Linux users in Active Directory
+# Linux users in Active Directory
+
+$EMPLOYER uses Active Directory as a Linux user directory, and the ops-pool had drank the sour Kool-Aid of 
+Remote Desktop and Windows tools for managing users and groups. Below are a few common tasks predicated on the OpenLDAP tools.  
+
+Sorry about the line wrapping...   
 
 
-Clear Active Directory "Disabled" checkbox:
+### Clear Active Directory "Disabled" checkbox:
 
 ```
 printf "
@@ -13,7 +18,7 @@ userAccountControl: 544
 ```
   
   
-Add user to Active Directory group "$GROUP":
+### Add user to Active Directory group "$GROUP":
 
 ```
 printf "
@@ -24,7 +29,7 @@ member: DN=$USER,OU=$USER_OU,DC=$SERVER,DC=$DOMAIN,DC=com
 ```
   
   
-Get users last password reset time in LDAP times. 
+### Get users last password reset time in LDAP times. 
 
 ```
 /usr/bin/ldapsearch -D 'CN=$admin_username,OU=$USER_OU,DC=$SERVER,DC=$DOMAIN,DC=com' -w '$admin_password' -h $SERVER.$DOMAIN.com -b  "DC=$SERVER,DC=$DOMAIN,DC=com" samAccountName=$USER_TO_CHECK pwdLastSet
