@@ -1,5 +1,5 @@
-### [[Managing Active Directory with OpenLDAP]]  
-### [[Notes on Github Enterprise]]  
+[[Managing Active Directory with OpenLDAP]]  
+[[Notes on Github Enterprise]]  
    * [[GHE-Emergency-Procedures]]  
    * [[Integrations and External Programs]]
    * [[Ergonomics and Annoyances]]
