@@ -1,0 +1,16 @@
+### Jira & Selenium
+
+**Install DejaVu-Sans fonts packages on your JIRA hosts**
+
+Otherwise you will get non-Roman characters, which will choke-out [Selenium](https://www.seleniumhq.org/)
+
+![Jira displaying non-Roman characters](sources/images/Jira_Sanskrit.png)
+
+
+```
+yum install ghostscript;
+yum install dejavu-fonts-common;
+yum install dejavu-sans-fonts;
+yum install dejavu-sans-mono-fonts;
+yum install motif;
+```
