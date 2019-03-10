@@ -10,15 +10,6 @@ If it didn't need a complete [script](https://github.com/lbonanomi/scripts/#atla
 
 [[Jira User and Directory Management]]  
 [[Jira Plugins]]  
-[[Jira Email]]
-[[Jira and Selenium]]
-
-
-### Misc Jira scripting
-
-**Get a WebSudo Token for cURL**
-
-```
-curl -s -o /dev/null -k -c cookies.txt -d "os_username=$jira_username&os_password=$jira_password" https://jira.company.com/login.jsp;
-TOKEN=$(awk '!/^#/ && !/^$/ { print $NF }' cookies.txt)
-```
+[[Jira Email]]  
+[[Jira and Selenium]]  
+[[Misc Jira Scripting]]  
