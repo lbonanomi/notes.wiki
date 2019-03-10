@@ -1,10 +1,8 @@
-# Notebooks
+## Various notebooks
 
 > Forget-me-nots  
 > Help me to remember   
 > -Patrice Rushen  
-
-## Various notebooks
 
 
 ### [[Managing Active Directory with OpenLDAP]]  
