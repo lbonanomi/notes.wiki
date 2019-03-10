@@ -14,3 +14,6 @@
    * [[Jira Email]]  
    * [[Jira and Selenium]]  
    * [[Misc Jira Scripting]]  
+
+**[[Notes on Jenkins]]**
+  * [[Am I the live Jenkins?]]
