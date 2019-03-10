@@ -8,7 +8,7 @@ Various hints and instructions for the installation, engineering and management 
 
 If it didn't need a complete [script](https://github.com/lbonanomi/scripts/#atlassian-jiracrowd-things) it ended-up here.
 
-[[Jira User and Directory Management]]
+[[Jira User and Directory Management]]  
 [[Jira Plugins]]
 
 ### Jira email
