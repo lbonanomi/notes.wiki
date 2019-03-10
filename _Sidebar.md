@@ -1,6 +1,6 @@
-[[Managing Active Directory with OpenLDAP]]  
+**[[Managing Active Directory with OpenLDAP]]**  
 
-[[Notes on Github Enterprise]]  
+**[[Notes on Github Enterprise]]**  
    * [[GHE-Emergency-Procedures]]  
    * [[Integrations and External Programs]]
    * [[Ergonomics and Annoyances]]
@@ -8,7 +8,7 @@
    * [[Upgrades]]
    * [[GHE Backups and Restores]]
 
-[[Assorted Opinions and Maxims for Jira Engineering]]
+**[[Assorted Opinions and Maxims for Jira Engineering]]**
    * [[Jira User and Directory Management]]  
    * [[Jira Plugins]]  
    * [[Jira Email]]  
