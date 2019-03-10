@@ -5,6 +5,6 @@
 > -Patrice Rushen  
 
 
-* [[Idioms for managing Linux users in Active Directory]]  
+* [[Managing Active Directory with OpenLDAP]]  
 * [[Assorted Opinions and Maxims for Jira Engineering]]  
 * [[Notes on Github Enterprise]]  
