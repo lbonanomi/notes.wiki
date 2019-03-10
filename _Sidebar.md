@@ -6,7 +6,7 @@
    * [[Ergonomics and Annoyances]]
    * [[GHE Throttles]]
    * [[Upgrades]]
-   * [[GHE Backups]]
+   * [[GHE Backups and Restores]]
 
 [[Assorted Opinions and Maxims for Jira Engineering]]
    * [[Jira User and Directory Management]]  
