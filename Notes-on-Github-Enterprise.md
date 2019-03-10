@@ -11,21 +11,6 @@ Hopefully a few helpful notes for support engineers who have been assigned issue
 * [Ergonomics & Annoyances](Ergonomics-and-Annoyances)  
 
 
-### Emergency Procedures
-
-#### Pre-Flight Checks Failing
-
-Pre Flight Check failure pages on a formerly working instance are scary, but might not be a crisis. If the instance was crash-rebooted running ```ghe-config-apply``` will force the config files to be reloaded and services restarted on a GHE instance.
-
-#### Pink Unicorn Error
-
-If the front page of a GHE instance shows a Pink Unicorn:  
-
-![Unicorn Head](images/Unicorn.png)  
-
-Check the state & fullness of filesystems on the appliance, this has been symptomatic of a filled disk before.
-
-#### Deleted Repos
 
 ##### Restoring from ghe-backup archive
 
