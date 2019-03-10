@@ -1,4 +1,4 @@
-# Linux users in Active Directory
+# Managing Active Directory with OpenLDAP
 
 $EMPLOYER uses Active Directory as a Linux user directory, and the ops-pool had drank the sour Kool-Aid of 
 Remote Desktop and Windows tools for managing users and groups. Below are a few common tasks predicated on the OpenLDAP tools.  
