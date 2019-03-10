@@ -23,3 +23,6 @@
    * [[Jira Email]]  
    * [[Jira and Selenium]]  
    * [[Misc Jira Scripting]]  
+
+### [[Notes on Jenkins]]
+   * [[Jira User and Directory Management]]  
