@@ -4,7 +4,19 @@
 > Help me to remember   
 > -Patrice Rushen  
 
+[[Managing Active Directory with OpenLDAP]]  
 
-* [[Managing Active Directory with OpenLDAP]]  
-* [[Assorted Opinions and Maxims for Jira Engineering]]  
-* [[Notes on Github Enterprise]]  
+[[Notes on Github Enterprise]]  
+   * [[GHE-Emergency-Procedures]]  
+   * [[Integrations and External Programs]]
+   * [[Ergonomics and Annoyances]]
+   * [[GHE Throttles]]
+   * [[Upgrades]]
+   * [[GHE Backups]]
+
+[[Assorted Opinions and Maxims for Jira Engineering]]
+   * [[Jira User and Directory Management]]  
+   * [[Jira Plugins]]  
+   * [[Jira Email]]  
+   * [[Jira and Selenium]]  
+   * [[Misc Jira Scripting]]  
