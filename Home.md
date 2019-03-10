@@ -27,4 +27,7 @@
 ### [[Notes on Jenkins]]
    * [[Am I the live Jenkins?]]  
 
+### [[Notes on Openstack]]
+   * [[Openstack VMs from cURL]]
+
 ### [[Notes on SSL]]
