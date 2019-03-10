@@ -4,7 +4,7 @@
 
 Otherwise you will get non-Roman characters, which will choke-out [Selenium](https://www.seleniumhq.org/)
 
-![Jira displaying non-Roman characters](sources/images/Jira_Sanskrit.png)
+![Jira displaying non-Roman characters](https://github.com/lbonanomi/notes/blob/master/jira/sources/images/Jira_Sanskrit.png)
 
 
 ```
