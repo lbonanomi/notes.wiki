@@ -8,7 +8,7 @@
    * [[Upgrades]]
    * [[GHE Backups and Restores]]
 
-**[[Assorted Opinions and Maxims for Jira Engineering]]**
+**[[Notes on Jira]]**
    * [[Jira User and Directory Management]]  
    * [[Jira Plugins]]  
    * [[Jira Email]]  
