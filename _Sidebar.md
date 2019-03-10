@@ -1,1 +1,1 @@
-[[Linux users in Active Directory]]
+[[Managing Active Directory with OpenLDAP]]
