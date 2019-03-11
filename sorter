@@ -12,5 +12,5 @@ do
 		do
 			echo -e "\t * [[$page]]"
 		done
-	) | tee -a Home.md | tee -a _Sidebar.md
+	) | sed -e 's/\.md//' | tee -a Home.md | tee -a _Sidebar.md
 done
