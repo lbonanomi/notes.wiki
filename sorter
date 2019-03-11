@@ -1,0 +1,16 @@
+#!/bin/bash
+
+rm Home.md
+rm _Sidebar.md
+
+ls Notes-on-* | sort | awk -F"-" '{ print $NF }' | awk -F".md" '{ print $1 }' | while read subject
+do
+	(
+		echo "**[[$subject]]**"
+
+		ls -1 "$subject"-* 2>/dev/null | while read page
+		do
+			echo -e "\t * [[$page]]"
+		done
+	) | tee -a Home.md | tee -a _Sidebar.md
+done
