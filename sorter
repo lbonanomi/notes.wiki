@@ -6,7 +6,7 @@ rm _Sidebar.md
 ls Notes-on-* | sort | awk -F"-" '{ print $NF }' | awk -F".md" '{ print $1 }' | while read subject
 do
 	(
-		echo "**[[Notes-on-$subject]]**  "
+		echo "* **[[Notes-on-$subject]]**  "
 
 		ls -1 "$subject"-* 2>/dev/null | while read page
 		do
