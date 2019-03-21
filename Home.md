@@ -10,9 +10,9 @@
 * **[[Notes-on-Jira]]**  
     * [[Jira-Selenium]]  
     * [[Jira-Email]]  
-    * [[Jira-Misc-Scripting]]  
+    * [[Jira-Scripting]]  
     * [[Jira-Plugins]]  
-    * [[Jira-User-and-Directory-Management]]  
+    * [[Jira-Users]]  
 * **[[Notes-on-Openstack]]**  
     * [[Openstack-VMs-from-cURL]]  
 * **[[Notes-on-SSL]]**  
