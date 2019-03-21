@@ -5,5 +5,5 @@ If it didn't need a complete [script](https://github.com/lbonanomi/scripts/#atla
 [[Jira User and Directory Management]]  
 [[Jira Plugins]]  
 [[Jira Email]]  
-[[Jira and Selenium]]  
-[[Misc Jira Scripting]]  
+[[Jira Selenium]]  
+[[Jira Scripting]]  
