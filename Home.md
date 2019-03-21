@@ -8,7 +8,7 @@
 * **[[Notes-on-Jenkins]]**  
     * [[Jenkins-am-I-live?]]  
 * **[[Notes-on-Jira]]**  
-    * [[Jira-and-Selenium]]  
+    * [[Jira-Selenium]]  
     * [[Jira-Email]]  
     * [[Jira-Misc-Scripting]]  
     * [[Jira-Plugins]]  
