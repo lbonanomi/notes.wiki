@@ -1,1 +1,1 @@
-[Customizing Jira Email Templates](Jira-Email-Templates)
+[Customizing Jira Email Templates](Jira:Email:Templates)
