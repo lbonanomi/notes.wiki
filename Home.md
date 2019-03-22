@@ -8,11 +8,11 @@
 * **[[Notes-on-Jenkins]]**  
     * [[Jenkins-am-I-live?]]  
 * **[[Notes-on-Jira]]**  
-    * [[Jira-Selenium]]  
-    * [[Jira-Email]]  
-    * [[Jira-Scripting]]  
-    * [[Jira-Plugins]]  
-    * [[Jira-Users]]  
+    * [[Jira:Selenium]]  
+    * [[Jira:Email]]  
+    * [[Jira:Scripting]]  
+    * [[Jira:Plugins]]  
+    * [[Jira:Users]]  
 * **[[Notes-on-Openstack]]**  
     * [[Openstack-VMs-from-cURL]]  
 * **[[Notes-on-SSL]]**  
