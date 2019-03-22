@@ -48,13 +48,13 @@ curl -s -X POST -H 'Content-Type: application/json'  -H 'X-Auth-Token: $FETCHED_
   
 5. Get available IPs:
   
-```
+```bash
 curl -i -H 'Content-Type: application/json' -d '{"auth":{"identity":{"methods":["password"],"password":{"user":{"name":"lbonanomi","domain":{"id":"default"},"password":"LULZ_NO_PASSWORDS"}}},"scope":{"project":{"name":"$TENANCY_NAME","domain":{"id":"default"}}}}}'  "https://openstack.$DOMAIN.com:5000/v3/auth/tokens?nocatalog"
 ```
   
 6. Hang an IP on it
   
-```
+```bash
 curl -s -X POST -H 'Content-Type: application/json'  -H 'X-Auth-Token: $FETCHED_TOKEN'   -d '{ 
     "addFloatingIp" : { 
             "address": "100.70.19.216"  
