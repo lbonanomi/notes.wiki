@@ -1,1 +1,1 @@
-[Jira LDAP Password Qualifications](Jira-Password-Qualifications)
+[Jira LDAP Password Qualifications](https://github.com/lbonanomi/notes/wiki/Jira:Password:LDAP-Qualifications)
