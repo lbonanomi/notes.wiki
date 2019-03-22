@@ -1,18 +1,1 @@
-* **[[Notes-on-GithubEnterprise]]**  
-    * [[GithubEnterprise-Backups-and-Restores]]  
-    * [[GithubEnterprise-Emergency-Procedures]]  
-    * [[GithubEnterprise-Ergonomics-and-Annoyances]]  
-    * [[GithubEnterprise-Integrations-and-External-Programs]]  
-    * [[GithubEnterprise-Throttles]]  
-    * [[GithubEnterprise-Upgrades]]  
-* **[[Notes-on-Jenkins]]**  
-    * [[Jenkins-am-I-live?]]  
-* **[[Notes-on-Jira]]**  
-    * [[Jira:Selenium]]  
-    * [[Jira:Email]]  
-    * [[Jira:Scripting]]  
-    * [[Jira:Plugins]]  
-    * [[Jira:Users]]  
-* **[[Notes-on-Openstack]]**  
-    * [[Openstack-VMs-from-cURL]]  
-* **[[Notes-on-SSL]]**  
+Please see search box for now
