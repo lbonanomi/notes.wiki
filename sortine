@@ -6,7 +6,7 @@ do
 	
 	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
 	do
-		printf "    [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
+		printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
 	done
 
 	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
