@@ -1,1 +1,1 @@
-GHE:Search:Page-Not-Found.md
+[[GHE:Search:Page-Not-Found]]
