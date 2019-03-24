@@ -6,7 +6,7 @@
 * [Throttles](https://github.com/lbonanomi/notes/wiki/GHE:Throttles)  
 * [Usage](https://github.com/lbonanomi/notes/wiki/GHE:Usage)  
 ### Jenkins  
-* [UI](https://github.com/lbonanomi/notes/wiki/Jenkins:UI)  
+* [Am-I-live?.md](https://github.com/lbonanomi/notes/wiki/Jenkins:Am-I-live?.md)  
 ### Jira  
 * [Email](https://github.com/lbonanomi/notes/wiki/Jira:Email)  
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
