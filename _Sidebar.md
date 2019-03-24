@@ -1,6 +1,6 @@
 ### GHE  
-* [Backup-and-Restore](https://github.com/lbonanomi/notes/wiki/GHE:Backup-and-Restore)  
-* [Emergencies](https://github.com/lbonanomi/notes/wiki/GHE:Emergencies)  
+* [Backup-and-Restore](https://github.com/lbonanomi/notes/wiki/GHE:Backup-and-Restore)
+* [Emergencies](https://github.com/lbonanomi/notes/wiki/GHE:Emergencies)
 * [Integrations-and-External-Programs](https://github.com/lbonanomi/notes/wiki/GHE:Integrations-and-External-Programs)  
 * [Search](https://github.com/lbonanomi/notes/wiki/GHE:Search)  
 * [Throttles](https://github.com/lbonanomi/notes/wiki/GHE:Throttles)  
