@@ -15,7 +15,7 @@ do
 
 	if [[ $(ls "$subject"* | awk -F":" '{ print NF }' | sort -n | tail -1) -eq 2 ]]
 	then
-		ls "$subject"* | awk -F":" '$2 ~ /md$/ { print $2 }' | sort | uniq | while read heading
+		ls "$subject"* | awk -F":" '$2 ~ /md$/ { print $2 }' | sed -e 's/\.md//' | sort | uniq | while read heading
 		do
 			printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
 		done
