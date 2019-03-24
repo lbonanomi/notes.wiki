@@ -1,5 +1,5 @@
-[[GHE:Usage:Clickable-Usernames.md]]  
-[[GHE:Usage:OAUTH-User-Failures.md]]  
-GHE:Usage:Organizations.md
-GHE:Usage:Pull-Requests.md
-GHE:Usage:Token-Permissions.md
+[[GHE:Usage:Clickable-Usernames]]
+[[GHE:Usage:OAUTH-User-Failures]]
+[[GHE:Usage:Organizations]]
+[[GHE:Usage:Pull-Requests]]
+[[GHE:Usage:Token-Permissions]]

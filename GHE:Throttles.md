@@ -1,1 +1,1 @@
-GHE:Throttles:Abuse-Throttle.md
+[[GHE:Throttles:Abuse-Throttle]]

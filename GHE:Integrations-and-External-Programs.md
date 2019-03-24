@@ -1,3 +1,3 @@
-GHE:Integrations-and-External-Programs:Jenkins.md
-GHE:Integrations-and-External-Programs:NuGet.md
-GHE:Integrations-and-External-Programs:Python-Git-Libraries.md
+[[GHE:Integrations-and-External-Programs:Jenkins]]
+[[GHE:Integrations-and-External-Programs:NuGet]]
+[[GHE:Integrations-and-External-Programs:Python-Git-Libraries]]

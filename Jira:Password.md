@@ -1,2 +1,2 @@
-Jira:Password:LDAP-Qualifications.md
-Jira:Password:Postgres-Reset.md
+[[Jira:Password:LDAP-Qualifications]]
+[[Jira:Password:Postgres-Reset]]

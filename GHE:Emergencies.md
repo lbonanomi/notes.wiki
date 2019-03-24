@@ -1,9 +1,4 @@
-### [Pre-Flight Checks Failing](GHE-Emergencies-Preflight)
-### Pink Unicorn Error
-### Deleted Repos
-### LDAP 
-
-GHE:Emergencies:Deleted-Repo.md
-GHE:Emergencies:LDAP-Failure.md
-GHE:Emergencies:Pink-Unicorn.md
-GHE:Emergencies:Preflight.md
+[[GHE:Emergencies:Deleted-Repo]]
+[[GHE:Emergencies:LDAP-Failure]]
+[[GHE:Emergencies:Pink-Unicorn]]
+[[GHE:Emergencies:Preflight]]
