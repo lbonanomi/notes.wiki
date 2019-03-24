@@ -11,12 +11,15 @@ do
 		printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
 	done
 
-	# Straight-links for not-deep articles	
+	# If the subject is only $SUBJECT:$ARTICLE deep, show it.
 
-	ls "$subject"* | awk -F":" '$2 ~ /md$/ { print $2 }' | sort | uniq | while read heading
-	do
-		printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
-	done
+	if [[ $(ls "$subject"* | awk -F":" '{ print NF }' | sort -n | tail -1) -eq 2 ]]
+	then
+		ls "$subject"* | awk -F":" '$2 ~ /md$/ { print $2 }' | sort | uniq | while read heading
+		do
+			printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
+		done
+	fi
 
 	# Create subject master pages
 
