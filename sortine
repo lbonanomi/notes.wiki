@@ -14,4 +14,4 @@ do
 		rm $subject":"$heading".md"
 		ls $subject":"$heading":"*  | sed -e 's/\.md$//' | awk '{ print "[["$0"]]  " }' >> $subject":"$heading".md"
 	done
-done
+done > _Sidebar.md
