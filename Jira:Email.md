@@ -1,1 +1,1 @@
-[[Jira:Email:Templates]]
+[[Jira:Email:Templates]]  

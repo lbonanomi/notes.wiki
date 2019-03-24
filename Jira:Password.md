@@ -1,2 +1,2 @@
-[[Jira:Password:LDAP-Qualifications]]
-[[Jira:Password:Postgres-Reset]]
+[[Jira:Password:LDAP-Qualifications]]  
+[[Jira:Password:Postgres-Reset]]  

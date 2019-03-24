@@ -12,6 +12,6 @@ do
 	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
 	do
 		rm $subject":"$heading".md"
-		ls $subject":"$heading":"*  | sed -e 's/\.md$//' | awk '{ print "[["$0"]]" }' >> $subject":"$heading".md"
+		ls $subject":"$heading":"*  | sed -e 's/\.md$//' | awk '{ print "[["$0"]]  " }' >> $subject":"$heading".md"
 	done
 done
