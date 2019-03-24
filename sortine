@@ -1,0 +1,17 @@
+#!/usr/bin/bash
+
+ls | awk -F":" 'NF == 2 { print $1 }' | uniq | while read subject
+do
+	printf "**$subject**  \n"
+	
+	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
+	do
+		printf "    [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
+	done
+
+	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
+	do
+		ls $subject":"$heading":"* >> $subject":"$heading".md"
+		#rm $subject":"$heading".md"
+	done
+done
