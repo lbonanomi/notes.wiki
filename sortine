@@ -3,8 +3,17 @@
 ls | awk -F":" 'NF == 2 { print $1 }' | uniq | while read subject
 do
 	printf "### $subject  \n"
+
+	# Sub-headings for 3-plus deep articles
 	
 	ls "$subject"* | awk -F":" '$2 !~ /md$/ { print $2 }' | sort | uniq | while read heading
+	do
+		printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
+	done
+
+	# Straight-links for not-deep articles	
+
+	ls "$subject"* | awk -F":" '$2 ~ /md$/ { print $2 }' | sort | uniq | while read heading
 	do
 		printf "* [$heading](https://github.com/lbonanomi/notes/wiki/$subject:$heading)  \n"
 	done
