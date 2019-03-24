@@ -5,7 +5,6 @@
 * [Search](https://github.com/lbonanomi/notes/wiki/GHE:Search)  
 * [Throttles](https://github.com/lbonanomi/notes/wiki/GHE:Throttles)  
 * [Usage](https://github.com/lbonanomi/notes/wiki/GHE:Usage)  
-### Jenkins  
 ### Jira  
 * [Email](https://github.com/lbonanomi/notes/wiki/Jira:Email)  
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
