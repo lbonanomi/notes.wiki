@@ -1,0 +1,1 @@
+Plugins must be present locally on all nodes in $JIRA-HOME/plugins/installed-plugins
