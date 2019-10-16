@@ -1,5 +1,6 @@
 ### GHE  
 * [Backup-and-Restore](https://github.com/lbonanomi/notes/wiki/GHE:Backup-and-Restore)  
+* [Console](https://github.com/lbonanomi/notes/wiki/GHE:Console)  
 * [Emergencies](https://github.com/lbonanomi/notes/wiki/GHE:Emergencies)  
 * [Housekeeping](https://github.com/lbonanomi/notes/wiki/GHE:Housekeeping)  
 * [Integrations-and-External-Programs](https://github.com/lbonanomi/notes/wiki/GHE:Integrations-and-External-Programs)  
@@ -11,6 +12,7 @@
 ### Jira  
 * [Email](https://github.com/lbonanomi/notes/wiki/Jira:Email)  
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
+* [Plugins](https://github.com/lbonanomi/notes/wiki/Jira:Plugins)  
 * [Users](https://github.com/lbonanomi/notes/wiki/Jira:Users)  
 ### OpenLDAP  
 * [Active-Directory-User-Disabled-Checkbox](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Active-Directory-User-Disabled-Checkbox)  
@@ -22,3 +24,5 @@
 * [Correlate-PEM-and-KEY-Files](https://github.com/lbonanomi/notes/wiki/SSL:Correlate-PEM-and-KEY-Files)  
 * [Get-Domain-for-SSL-Cert](https://github.com/lbonanomi/notes/wiki/SSL:Get-Domain-for-SSL-Cert)  
 * [Java-Keystores](https://github.com/lbonanomi/notes/wiki/SSL:Java-Keystores)  
+### kubernetes  
+* [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
