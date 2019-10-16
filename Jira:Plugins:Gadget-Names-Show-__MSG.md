@@ -1,0 +1,1 @@
+Jira 7 acts strangely with IBM JVM
