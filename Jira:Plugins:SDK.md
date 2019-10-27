@@ -1,0 +1,1 @@
+If the SDK Jira fails to start with a long-list of failed core plugins check the firewalling.
