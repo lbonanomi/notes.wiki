@@ -1,0 +1,1 @@
+If your disk isn;;t actually full, try: `sysctl fs.inotify.max_user_watches=1048576`
