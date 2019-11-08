@@ -1,4 +1,4 @@
-#!/opt/bb/bin/bash
+#!/bin/bash
 
 ls | awk -F":" 'NF == 2 { print $1 }' | uniq | while read subject
 do

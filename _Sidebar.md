@@ -1,3 +1,5 @@
+### Apache  
+* [Compile](https://github.com/lbonanomi/notes/wiki/Apache:Compile)  
 ### GHE  
 * [Backup-and-Restore](https://github.com/lbonanomi/notes/wiki/GHE:Backup-and-Restore)  
 * [Console](https://github.com/lbonanomi/notes/wiki/GHE:Console)  
@@ -7,6 +9,10 @@
 * [Search](https://github.com/lbonanomi/notes/wiki/GHE:Search)  
 * [Throttles](https://github.com/lbonanomi/notes/wiki/GHE:Throttles)  
 * [Usage](https://github.com/lbonanomi/notes/wiki/GHE:Usage)  
+### Grafana  
+* [Build](https://github.com/lbonanomi/notes/wiki/Grafana:Build)  
+### Java  
+* [Gradle](https://github.com/lbonanomi/notes/wiki/Java:Gradle)  
 ### Jenkins  
 * [Am-I-live](https://github.com/lbonanomi/notes/wiki/Jenkins:Am-I-live)  
 ### Jira  
@@ -14,6 +20,8 @@
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
 * [Plugins](https://github.com/lbonanomi/notes/wiki/Jira:Plugins)  
 * [Users](https://github.com/lbonanomi/notes/wiki/Jira:Users)  
+### kubernetes  
+* [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
 ### OpenLDAP  
 * [Active-Directory-User-Disabled-Checkbox](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Active-Directory-User-Disabled-Checkbox)  
 * [Add-User-to-Active-Directory-Group](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Add-User-to-Active-Directory-Group)  
@@ -24,5 +32,3 @@
 * [Correlate-PEM-and-KEY-Files](https://github.com/lbonanomi/notes/wiki/SSL:Correlate-PEM-and-KEY-Files)  
 * [Get-Domain-for-SSL-Cert](https://github.com/lbonanomi/notes/wiki/SSL:Get-Domain-for-SSL-Cert)  
 * [Java-Keystores](https://github.com/lbonanomi/notes/wiki/SSL:Java-Keystores)  
-### kubernetes  
-* [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
