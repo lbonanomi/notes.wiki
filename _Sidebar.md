@@ -16,12 +16,13 @@
 ### Jenkins  
 * [Am-I-live](https://github.com/lbonanomi/notes/wiki/Jenkins:Am-I-live)  
 ### Jira  
+* [Datacenter](https://github.com/lbonanomi/notes/wiki/Jira:Datacenter)  
 * [Email](https://github.com/lbonanomi/notes/wiki/Jira:Email)  
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
 * [Plugins](https://github.com/lbonanomi/notes/wiki/Jira:Plugins)  
+* [Scripting](https://github.com/lbonanomi/notes/wiki/Jira:Scripting)  
+* [Selenium](https://github.com/lbonanomi/notes/wiki/Jira:Selenium)  
 * [Users](https://github.com/lbonanomi/notes/wiki/Jira:Users)  
-### kubernetes  
-* [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
 ### OpenLDAP  
 * [Active-Directory-User-Disabled-Checkbox](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Active-Directory-User-Disabled-Checkbox)  
 * [Add-User-to-Active-Directory-Group](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Add-User-to-Active-Directory-Group)  
@@ -32,3 +33,5 @@
 * [Correlate-PEM-and-KEY-Files](https://github.com/lbonanomi/notes/wiki/SSL:Correlate-PEM-and-KEY-Files)  
 * [Get-Domain-for-SSL-Cert](https://github.com/lbonanomi/notes/wiki/SSL:Get-Domain-for-SSL-Cert)  
 * [Java-Keystores](https://github.com/lbonanomi/notes/wiki/SSL:Java-Keystores)  
+### kubernetes  
+* [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
