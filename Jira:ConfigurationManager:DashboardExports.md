@@ -1,0 +1,1 @@
+Jira dashboards exported with `Botron Configuation Manager` or `Project Configurator` *will not* export public dashboards.
