@@ -1,0 +1,1 @@
+`atlassian-jira/WEB-INF/classes/templates/jira/issue/field/thumbnail-columnview.vm`
