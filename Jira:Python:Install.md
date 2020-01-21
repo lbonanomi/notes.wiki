@@ -1,0 +1,1 @@
+`pip3-3.8 install  --trusted-host pypi.org --trusted-host files.pythonhosted.org jira-2.0.0-py2.py3-none-any.whl`
