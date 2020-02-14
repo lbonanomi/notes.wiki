@@ -1,0 +1,3 @@
+Generate a support bundle like so: `curl -v -k -u $ADMIN:$PASSWORD  -X POST -H "Content-Type:application/json"   -d '{"items":["APPLICATION_PROPERTIES","APPLICATION_CONFIG","TOMCAT_CONFIG","HEALTHCHECKS","AUTH_CONFIG","CACHE_CONFIG","APPLICATION_LOGS","TOMCAT_LOGS"],"limitFileSizes":false}' http://jira.host.company.com/rest/troubleshooting/latest/support-zip/local`
+
+It will write into the `export` subdir
