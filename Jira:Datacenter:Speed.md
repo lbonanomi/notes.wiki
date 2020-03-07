@@ -1,1 +1,1 @@
-Superfluous NFS mounts caused whopping slowdown
+Slow *opens* and *reads* on the cluster shared NFS mount caused horribly slow performance.
