@@ -1,4 +1,4 @@
-Jira may show undigested #renderChangeHistoryDetails() tags in an item's Activity Stream after an upgrade like so:
+Jira may show undigested `#renderChangeHistoryDetails()` tags in an item's Activity Stream after an upgrade like so:
 
 ![](https://github.com/lbonanomi/notes/blob/master/images/Jira-renderChangeHistoryDetails.png)
 
