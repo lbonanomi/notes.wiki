@@ -1,5 +1,5 @@
-> Sysadmin: "Jira is only running on one core"  
-> You: `ps -p $(pgrep -f atlassian-jira-standalone) -L -o pid,comm,psr,pcpu | sort -rnk4`  
+> Sysadmin: "[[Jira]] is only running on one core"  
+> You: `ps -p $(pgrep -f atlassian-[[Jira]]-standalone) -L -o pid,comm,psr,pcpu | sort -rnk4`  
 
 *No*, it isn't.  
 

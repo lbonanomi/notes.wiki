@@ -1,0 +1,19 @@
+ls *:* | awk -F":" '{ print $1 }' | tr [:upper:] [:lower:] | sort | uniq | while read crosstopic
+do
+        crosslabel="[[$(ls *:* | egrep -iw "$crosstopic" | awk -F":" '{ print $1 }' | head -1)]]"
+        echo "HILIGHT $crosslabel"
+
+        for article in $(ls *.md | egrep -v "_Sidebar.md|Notes-on")
+        do
+                grep -iw "$crosstopic" $article | egrep -v "_Sidebar.md|^Notes-on|^$crosstopic" >/dev/null && (
+                        echo $article | grep -iw $crosstopic >/dev/null || (
+                                echo "CROSSLINK $article WITH KEYWORD $crosstopic"
+                                echo  sed -e 's/\b'"$crosstopic"'\b/'"$crosslabel"'/gI'
+                                cat $article | sed -e 's/\b'"$crosstopic"'\b/'"$crosslabel"'/gI' > $article.new
+				mv $article.new $article
+                                echo
+                        )
+                )
+        done
+done
+

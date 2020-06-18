@@ -5,6 +5,6 @@ GHE UI is mostly a fancy interface for API call results, so poor API performance
 #### Check the utilization ratio for unicorn workers on the appliance:
 
 ```bash
-ps auxwww | awk '$NF ~ /util/ && /unicorn $INSTANCE_NAME/ && /^git/ { a=a+$(NF-1);b=b+1 } END { print a/b}'
+ps auxwww | awk '$NF ~ /util/ && /unicorn $INSTANCE_NAME/ && /^[[GHE]]/ { a=a+$(NF-1);b=b+1 } END { print a/b}'
 ```
 
