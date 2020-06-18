@@ -10,7 +10,7 @@ Caused by: sun.security.validator.ValidatorException:
 
 *If Java is managing SSL directly:* Java doesn't trust the certificate signer. If you have an internal CA append the intermediate certificate to the server's certificate.
 
-*If Java is behind an [[Apache]] proxy:* If you have an internal CA save a copy of the intermediate certificate on the proxy host, and point to it with the [[Apache]] config directive [SSLCertificateChainFile](https://httpd.[[Apache]].org/docs/current/mod/mod_ssl.html#sslcertificatechainfile) or create a stacked certificate (PEM/Chain/Key) and load with [SSLCertificateFile](https://httpd.[[Apache]].org/docs/current/mod/mod_ssl.html#sslcertificatefile).
+*If Java is behind an [[[[Apache]]]] proxy:* If you have an internal CA save a copy of the intermediate certificate on the proxy host, and point to it with the [[[[Apache]]]] config directive [SSLCertificateChainFile](https://httpd.[[[[Apache]]]].org/docs/current/mod/mod_ssl.html#sslcertificatechainfile) or create a stacked certificate (PEM/Chain/Key) and load with [SSLCertificateFile](https://httpd.[[[[Apache]]]].org/docs/current/mod/mod_ssl.html#sslcertificatefile).
 
 
 ## Generating keys
@@ -56,5 +56,5 @@ keytool -importkeystore -deststorepass $STORE_PASSWORD -destkeypass $STORE_PASSW
 ```
 
 
-[[[[GHE]]:Integrations-and-External-Programs:[[[[GHE]]]]]]
+[[[[[[GHE]]]]:Integrations-and-External-Programs:[[[[[[GHE]]]]]]]]
 
