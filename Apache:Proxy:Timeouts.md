@@ -1,4 +1,4 @@
-If [[[[Jira]]]] is timeing-out on large file uploads:
+If [[Jira]] is timeing-out on large file uploads:
 
 ```
         Timeout 5400
