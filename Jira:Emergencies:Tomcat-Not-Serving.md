@@ -1,0 +1,1 @@
+Noted in 7.13 to 8.5.5 upgrade: tomcat *does not listen* until initial reindex completes. Keep yer pants on.
