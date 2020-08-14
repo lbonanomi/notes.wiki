@@ -1,0 +1,1 @@
+`curl -s -k -u  $USER:$PASSWORD   https://jira.host.com/rest/plugins/1.0/`
