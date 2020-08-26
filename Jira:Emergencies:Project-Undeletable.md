@@ -1,0 +1,1 @@
+Jira can't delete a project if its index is not current. 
