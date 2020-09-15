@@ -7,3 +7,8 @@
 7. Enter values for the Login redirect URI. Use Base URI and append it with /login/okta, for example: https://grafana.example.com/login/okta.
 8. Click Done to finish creating the Okta application.
 9. Enable Okta OAuth in Grafana
+
+
+**IN CASE OF 400 ERRORS:**
+
+Confirm that `root_url` is set in case of Okta 400s that show a meaningless redirect URL. 
