@@ -1,3 +1,5 @@
+Workflows can be stored as XML in Github as-is. **...but** in-case of new statuses a JWB file is better. 
+
 ```bash
 
 $ cat layout.v2.json
