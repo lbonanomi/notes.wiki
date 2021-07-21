@@ -1,3 +1,6 @@
+As a Behaviour:
+
+```
 import com.atlassian.jira.component.ComponentAccessor
 import com.atlassian.jira.security.roles.ProjectRoleManager
 
@@ -16,3 +19,4 @@ if (projectRoleManager.isUserInProjectRole(currentUser, adminProjectRole, underl
     getFieldByName("Description").setReadOnly(true);
     getFieldByName("Priority").setReadOnly(true);
 }
+```
