@@ -6,10 +6,10 @@ Squash admin popups
 }```
 
 
-
 ```.aui-message-warning { 
   display: none !important;
 }```
+
 
 ```.aui-message-info { 
   display: none !important;
