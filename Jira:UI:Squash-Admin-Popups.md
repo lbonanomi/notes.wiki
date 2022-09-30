@@ -1,4 +1,4 @@
-Squash admin popups
+#Squash admin popups
 
 ```<style type="text/css">
 .aui-message-error { 
@@ -9,6 +9,8 @@ Squash admin popups
 ```.aui-message-warning { 
   display: none !important;
 }```
+
+![Jira warning](warn.png)
 
 
 ```.aui-message-info { 
