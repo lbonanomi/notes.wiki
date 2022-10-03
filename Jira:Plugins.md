@@ -1,4 +1,6 @@
+[[Jira:Plugins:Disable]]  
 [[Jira:Plugins:Gadget-Names-Show-__MSG]]  
+[[Jira:Plugins:Install]]  
 [[Jira:Plugins:Jira-Datacenter]]  
-[[Jira:Plugins:REST-Interface-to-UPM]]  
+[[Jira:Plugins:List]]  
 [[Jira:Plugins:SDK]]  

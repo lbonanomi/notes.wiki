@@ -1,4 +1,7 @@
 [[Jira:Emergencies:DisableSAMLRedirect]]  
 [[Jira:Emergencies:Issues-Not-Displayed]]  
+[[Jira:Emergencies:Project-Undeletable]]  
+[[Jira:Emergencies:SorryYouCantViewThisPage]]  
 [[Jira:Emergencies:SupportBundle]]  
+[[Jira:Emergencies:Tomcat-Not-Serving]]  
 [[Jira:Emergencies:UpdateLicenseInDatabase]]  

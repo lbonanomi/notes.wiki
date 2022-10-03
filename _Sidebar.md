@@ -13,6 +13,7 @@
 * [Usage](https://github.com/lbonanomi/notes/wiki/GHE:Usage)  
 ### Grafana  
 * [Build](https://github.com/lbonanomi/notes/wiki/Grafana:Build)  
+* [Okta](https://github.com/lbonanomi/notes/wiki/Grafana:Okta)  
 ### Java  
 * [Gradle](https://github.com/lbonanomi/notes/wiki/Java:Gradle)  
 ### Jenkins  
@@ -22,6 +23,7 @@
 * [Attachments](https://github.com/lbonanomi/notes/wiki/Jira:Attachments)  
 * [Avatars](https://github.com/lbonanomi/notes/wiki/Jira:Avatars)  
 * [ConfigurationManager](https://github.com/lbonanomi/notes/wiki/Jira:ConfigurationManager)  
+* [DVCS](https://github.com/lbonanomi/notes/wiki/Jira:DVCS)  
 * [Database](https://github.com/lbonanomi/notes/wiki/Jira:Database)  
 * [Datacenter](https://github.com/lbonanomi/notes/wiki/Jira:Datacenter)  
 * [Email](https://github.com/lbonanomi/notes/wiki/Jira:Email)  
@@ -31,10 +33,15 @@
 * [Password](https://github.com/lbonanomi/notes/wiki/Jira:Password)  
 * [Plugins](https://github.com/lbonanomi/notes/wiki/Jira:Plugins)  
 * [Python](https://github.com/lbonanomi/notes/wiki/Jira:Python)  
+* [ScriptRunner](https://github.com/lbonanomi/notes/wiki/Jira:ScriptRunner)  
 * [Scripting](https://github.com/lbonanomi/notes/wiki/Jira:Scripting)  
 * [Selenium](https://github.com/lbonanomi/notes/wiki/Jira:Selenium)  
+* [ServiceDesk](https://github.com/lbonanomi/notes/wiki/Jira:ServiceDesk)  
 * [UI](https://github.com/lbonanomi/notes/wiki/Jira:UI)  
 * [Users](https://github.com/lbonanomi/notes/wiki/Jira:Users)  
+* [Webhooks](https://github.com/lbonanomi/notes/wiki/Jira:Webhooks)  
+* [Workflow](https://github.com/lbonanomi/notes/wiki/Jira:Workflow)  
+* [Workflows](https://github.com/lbonanomi/notes/wiki/Jira:Workflows)  
 ### OpenLDAP  
 * [Active-Directory-User-Disabled-Checkbox](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Active-Directory-User-Disabled-Checkbox)  
 * [Add-User-to-Active-Directory-Group](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Add-User-to-Active-Directory-Group)  
@@ -45,6 +52,8 @@
 * [Correlate-PEM-and-KEY-Files](https://github.com/lbonanomi/notes/wiki/SSL:Correlate-PEM-and-KEY-Files)  
 * [Get-Domain-for-SSL-Cert](https://github.com/lbonanomi/notes/wiki/SSL:Get-Domain-for-SSL-Cert)  
 * [Java-Keystores](https://github.com/lbonanomi/notes/wiki/SSL:Java-Keystores)  
+### X  
+* [Enable](https://github.com/lbonanomi/notes/wiki/X:Enable)  
 ### kubernetes  
 * [minikube](https://github.com/lbonanomi/notes/wiki/kubernetes:minikube)  
 ### webdriver  
