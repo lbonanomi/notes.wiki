@@ -1,0 +1,1 @@
+/rest/bitbucket/1.0/audit/repository/all
