@@ -1,0 +1,1 @@
+Unito needs access to `/rest/api/2/serverInfo` to pair with Jira
