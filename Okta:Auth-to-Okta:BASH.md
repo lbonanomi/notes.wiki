@@ -13,7 +13,8 @@ auth() {
         TOKEN=$(curl -s -X POST -d "device_code=$CODE&grant_type=urn:ietf:params:oauth:grant-type:device_code&client_id=$API_AUTH_ID" $AUTH_ROOT/oauth2/v1/token | jq .access_token | tr -d '"')
 
         echo "$TOKEN"
-}```
+}
+```
 
 And use received TOKEN as:
 
