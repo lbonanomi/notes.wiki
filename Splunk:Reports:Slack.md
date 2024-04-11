@@ -1,6 +1,6 @@
 Generate a table of user-X inviting user-Y into channel-Z for whatever the specified search period is:
 
-index="slack" action=user_channel_join |. spath output=user path=actor.user.email |
+index="slack" action=user_channel_join | spath output=user path=actor.user.email |
 spath output=channel path=entity.channel.name |
 spath output=how path=details.type |
 where how="INVITED" |
