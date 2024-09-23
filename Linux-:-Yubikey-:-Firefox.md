@@ -1,0 +1,1 @@
+`sudo apt install libfido2-1 libfido2-dev libfido2-doc fido2-tools`
