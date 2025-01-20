@@ -1,0 +1,1 @@
+If you git mv or rename a file the log is restarted. Use ```[[GHE]] log --follow``` to track all changes.
