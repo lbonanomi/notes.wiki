@@ -59,6 +59,9 @@
 * [Webhooks](https://github.com/lbonanomi/notes/wiki/Jira:Webhooks)  
 * [Workflow](https://github.com/lbonanomi/notes/wiki/Jira:Workflow)  
 * [Workflows](https://github.com/lbonanomi/notes/wiki/Jira:Workflows)  
+### Linux  
+* [Performance](https://github.com/lbonanomi/notes/wiki/Linux:Performance)  
+* [Yubikey](https://github.com/lbonanomi/notes/wiki/Linux:Yubikey)  
 ### OpenLDAP  
 * [Active-Directory-User-Disabled-Checkbox](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Active-Directory-User-Disabled-Checkbox)  
 * [Add-User-to-Active-Directory-Group](https://github.com/lbonanomi/notes/wiki/OpenLDAP:Add-User-to-Active-Directory-Group)  
