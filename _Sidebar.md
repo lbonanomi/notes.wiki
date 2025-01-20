@@ -20,9 +20,6 @@
 * [Mail](https://github.com/lbonanomi/notes/wiki/GSuite:Mail)  
 ### Git  
 * [.gitconfig](https://github.com/lbonanomi/notes/wiki/Git:.gitconfig)  
-* [Apps](https://github.com/lbonanomi/notes/wiki/Git:Apps)  
-* [Auditing](https://github.com/lbonanomi/notes/wiki/Git:Auditing)  
-* [Deployments](https://github.com/lbonanomi/notes/wiki/Git:Deployments)  
 * [logs](https://github.com/lbonanomi/notes/wiki/Git:logs)  
 * [server](https://github.com/lbonanomi/notes/wiki/Git:server)  
 * [ssh](https://github.com/lbonanomi/notes/wiki/Git:ssh)  
