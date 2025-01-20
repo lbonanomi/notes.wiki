@@ -1,0 +1,1 @@
+You may make an end-run around a potentially bad .gitconfig with ```HOME="" git cmd```
