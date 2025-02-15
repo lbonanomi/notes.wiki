@@ -1,4 +1,4 @@
-Logged error:
+In case of this logged error:
 
 ```
 2020-05-04 06:57:00,286 http-nio-8080-exec-7 url:/rest/viewIssue...eLink/render/73820 
