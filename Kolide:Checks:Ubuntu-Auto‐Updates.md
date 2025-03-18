@@ -1,0 +1,1 @@
+`sudo dpkg-reconfigure -plow unattended-upgrades` to sooth the **Unattended Upgrades Shutdown** check that comes from Kolide
