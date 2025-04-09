@@ -1,1 +1,0 @@
-`/usr/local/kolide-k2/osquery.app/Contents/MacOS/osqueryd --S`
