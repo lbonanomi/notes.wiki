@@ -1,0 +1,1 @@
+`(lsblk -f | awk '$NF ~ /\// { print $NF }'; awk '!/^#/ && $2 ~ /^\// { print $2 }' /etc/fstab) | sort | uniq -c | awk '$1 == 1 { print $NF }'`
