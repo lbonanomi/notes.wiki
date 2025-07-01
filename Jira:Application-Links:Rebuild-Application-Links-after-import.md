@@ -1,3 +1,4 @@
+```
 THIS=$1
 
 # Get issues relationships
@@ -28,3 +29,4 @@ do
         JUNK=$(curl -ns https://jira.server.com/rest/api/latest/issue/$THIS/remotelink | jq .[].self)
         echo "DELETE $JUNK" >> /var/tmp/delete_these_links
 done
+```
