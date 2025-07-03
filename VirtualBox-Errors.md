@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/1466033/vboxmanage-error-details-code-ns-error-failure-0x80004005-component-machin
