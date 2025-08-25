@@ -1,4 +1,4 @@
-If [[Jira]] is timeing-out on large file uploads:
+If [[Jira]] is timing-out on large file uploads:
 
 ```
         Timeout 5400
@@ -12,5 +12,5 @@ If [[Jira]] is timeing-out on large file uploads:
                 BalancerMember http://sue:8080 route=three timeout=600
         </Proxy>
 
-        ProxyPass       /       balancer://jpinky/ stickysession=ROUTEID     timeout=600
+        ProxyPass       /       balancer://jpinky/stickysession=ROUTEID     timeout=600
 ```
