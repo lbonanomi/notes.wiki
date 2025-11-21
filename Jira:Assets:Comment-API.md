@@ -1,0 +1,1 @@
+`curl -H "Content-Type: application/json" -X POST -d '{"comment":"XXX", "objectId":15717, "role":1 }' -H "X-Atlassian-Token: nocheck"  https://jira.company.com/rest/insight/latest/comment/create`
