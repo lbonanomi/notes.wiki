@@ -1,3 +1,4 @@
+```
 subdomain:
   - ttl: 300
     type: CNAME
@@ -7,3 +8,4 @@ subdomain:
     values:
        exchange: smtp.google.com.
        preference: 1
+```
