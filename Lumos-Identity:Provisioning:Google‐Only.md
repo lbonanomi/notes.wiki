@@ -1,1 +1,1 @@
-To allow a Google user to auth to Lumos Identity, import them via CSV to the Google app
+To allow a Google user to auth to Lumos Identity, import them via CSV to the `Google Workspace` app
